@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 832 358" width="832" height="358" role="img" aria-label="SAG2 两轮扩展实现三跳接力、扇出与逐跳剪枝示意图" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', sans-serif">
+  <rect x="0.6" y="0.6" width="830.8" height="356.8" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <g transform="translate(16, 16)">
+    <defs>
+      <marker id="s5-arrM" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+        <path d="M 0 1 L 10 5 L 0 9 z" fill="#94A3B8"/>
+      </marker>
+      <marker id="s5-arrA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+        <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
+      </marker>
+    </defs>
+    <text x="108" y="26" text-anchor="middle" font-size="13" font-weight="bold" fill="#1E293B">第 0 轮：首轮命中</text>
+    <text x="380" y="26" text-anchor="middle" font-size="13" font-weight="bold" fill="#1E293B">第 1 轮：扇出与剪枝</text>
+    <text x="670" y="26" text-anchor="middle" font-size="13" font-weight="bold" fill="#1E293B">第 2 轮：跨越 3 跳边界</text>
+    <rect x="18" y="104" width="180" height="66" rx="8" fill="#ECFDF5" stroke="#16A34A" stroke-width="1.5"/>
+    <text x="108" y="131" text-anchor="middle" font-size="13" font-weight="bold" fill="#1E293B">d₁ 树枝伸到小红家</text>
+    <text x="108" y="153" text-anchor="middle" font-size="13" fill="#475569">0.92 ✓ 留作种子</text>
+    <rect x="18" y="194" width="180" height="58" rx="8" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.1" stroke-dasharray="4,3"/>
+    <text x="108" y="219" text-anchor="middle" font-size="13" fill="#475569">干扰段（仅含苹果）</text>
+    <text x="108" y="240" text-anchor="middle" font-size="13" fill="#64748B">0.08 ✕ 已剪枝</text>
+    <text x="239" y="68" text-anchor="middle" font-size="13" fill="#475569">抽新词</text>
+    <text x="239" y="88" text-anchor="middle" font-size="13" font-weight="bold" fill="#1D4ED8">「小红」</text>
+    <path d="M 198 137 C 240 137, 240 101, 280 101" fill="none" stroke="#2563EB" stroke-width="1.9" marker-end="url(#s5-arrA)"/>
+    <path d="M 198 137 C 240 137, 240 180, 280 180" fill="none" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4,3" marker-end="url(#s5-arrM)"/>
+    <path d="M 198 137 C 240 137, 240 250, 280 250" fill="none" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4,3" marker-end="url(#s5-arrM)"/>
+    <rect x="282" y="68" width="196" height="66" rx="8" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
+    <text x="380" y="95" text-anchor="middle" font-size="13" font-weight="bold" fill="#1E293B">d₂ 小红把果子给王叔</text>
+    <text x="380" y="117" text-anchor="middle" font-size="13" fill="#475569">0.89 ✓ 下轮种子</text>
+    <rect x="282" y="152" width="196" height="56" rx="8" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.2" stroke-dasharray="4,3"/>
+    <text x="380" y="176" text-anchor="middle" font-size="13" fill="#1E293B">d₃ 小红中午买奶茶</text>
+    <text x="380" y="197" text-anchor="middle" font-size="13" fill="#B91C1C">0.05 ✕ 当场掐断</text>
+    <rect x="282" y="222" width="196" height="56" rx="8" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.2" stroke-dasharray="4,3"/>
+    <text x="380" y="246" text-anchor="middle" font-size="13" fill="#1E293B">d₄ 小红复习考试</text>
+    <text x="380" y="267" text-anchor="middle" font-size="13" fill="#B91C1C">0.03 ✕ 当场掐断</text>
+    <text x="518" y="60" text-anchor="middle" font-size="13" fill="#475569">抽新词</text>
+    <text x="518" y="80" text-anchor="middle" font-size="13" font-weight="bold" fill="#1D4ED8">「王叔」</text>
+    <path d="M 478 101 C 520 101, 520 97, 558 97" fill="none" stroke="#2563EB" stroke-width="1.9" marker-end="url(#s5-arrA)"/>
+    <path d="M 478 101 C 520 101, 520 176, 558 176" fill="none" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4,3" marker-end="url(#s5-arrM)"/>
+    <rect x="560" y="64" width="220" height="66" rx="8" fill="#ECFDF5" stroke="#16A34A" stroke-width="1.6"/>
+    <text x="670" y="91" text-anchor="middle" font-size="13" font-weight="bold" fill="#1E293B">d₅ 王叔把果子喂猫了</text>
+    <text x="670" y="113" text-anchor="middle" font-size="13" fill="#475569">0.91 ✓ 终局证据</text>
+    <rect x="560" y="148" width="220" height="56" rx="8" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.2" stroke-dasharray="4,3"/>
+    <text x="670" y="172" text-anchor="middle" font-size="13" fill="#1E293B">d₆ 王叔昨天修自行车</text>
+    <text x="670" y="193" text-anchor="middle" font-size="13" fill="#B91C1C">0.04 ✕ 当场掐断</text>
+    <rect x="560" y="222" width="220" height="58" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.1" stroke-dasharray="3,3"/>
+    <text x="670" y="246" text-anchor="middle" font-size="13" fill="#475569">d₅ 与原问题零词重合</text>
+    <text x="670" y="267" text-anchor="middle" font-size="13" fill="#64748B">依靠两块跳板接力捞回</text>
+    <text x="400" y="308" text-anchor="middle" font-size="13" fill="#64748B">注：扩展 2 轮即可串起「提问 → d₁ → d₂ → d₅」3 跳链；低分分支被剪枝，不再向下一跳扩散</text>
+  </g>
+</svg>
